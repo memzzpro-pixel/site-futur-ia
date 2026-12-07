@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<!-- ============================================================
+     C'EST QUOI L'IA? — definition.html
+     Le HTML structure le contenu. Le style est dans css/style.css.
+     Chercher « À REMPLACER » pour trouver chaque texte à écrire.
+     ============================================================ -->
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>C'est quoi l'IA? | Le futur de l'IA</title>
+  <meta name="description" content="Un site pour comprendre l'intelligence artificielle : son histoire, ses impacts et son futur.">
+
+  <!-- Polices de Google Fonts : Space Grotesk (titres) et Inter (texte) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+
+  <!-- Feuille de style commune à toutes les pages -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- ===================== EN-TÊTE ET MENU =====================
+       Ce bloc est le même sur toutes les pages. Seule la classe « actif »
+       change de place pour indiquer la page où l'on se trouve. -->
+  <header class="entete">
+    <div class="conteneur entete-contenu">
+      <a href="index.html" class="logo"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="16" cy="16" r="14.5" stroke="#22D3EE" stroke-width="1.5"/><path d="M9.5 12.5 16 8l6.5 5-3 8.5-8.5-1.5z M16 8l3.5 13.5 M9.5 12.5l10 9" stroke="#22D3EE" stroke-width="1.2" stroke-linejoin="round"/><circle cx="9.5" cy="12.5" r="2" fill="#F5F7FA"/><circle cx="16" cy="8" r="2" fill="#F5F7FA"/><circle cx="22.5" cy="13" r="2" fill="#8B5CF6"/><circle cx="19.5" cy="21.5" r="2" fill="#F5F7FA"/><circle cx="11" cy="20" r="2" fill="#F5F7FA"/></svg><span>Le futur de l'IA</span></a>
+
+      <!-- Bouton « hamburger » : visible seulement sur cellulaire -->
+      <button class="bouton-menu" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="menu" id="menu" aria-label="Navigation principale">
+        <ul class="menu-liste">
+        <li><a href="index.html" class="menu-lien">Accueil</a></li>
+        <li class="menu-groupe">
+          <button class="menu-lien menu-bouton actif" aria-expanded="false">Comprendre <svg viewBox="0 0 10 10" fill="none" aria-hidden="true"><path d="M1.5 3.5 5 7l3.5-3.5" stroke="currentColor" stroke-width="1.5"/></svg></button>
+          <ul class="sous-menu">
+            <li><a href="definition.html" class="actif" aria-current="page">C'est quoi l'IA?</a></li>
+            <li><a href="histoire.html">L'histoire de l'IA</a></li>
+            <li><a href="lexique.html">Lexique</a></li>
+          </ul>
+        </li>
+        <li class="menu-groupe">
+          <button class="menu-lien menu-bouton" aria-expanded="false">Impacts <svg viewBox="0 0 10 10" fill="none" aria-hidden="true"><path d="M1.5 3.5 5 7l3.5-3.5" stroke="currentColor" stroke-width="1.5"/></svg></button>
+          <ul class="sous-menu">
+            <li><a href="impacts.html">L'IA aujourd'hui</a></li>
+            <li><a href="dangers.html">Les dangers</a></li>
+          </ul>
+        </li>
+        <li><a href="futur.html" class="menu-lien">Le futur</a></li>
+        <li><a href="quiz.html" class="menu-lien">Quiz</a></li>
+        <li class="menu-fin"><a href="a-propos.html" class="bouton bouton-contour bouton-petit">À propos</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===================== BANDEAU DE TITRE ===================== -->
+    <section class="bandeau">
+      <div class="conteneur">
+        <p class="etiquette">Comprendre · 01</p>
+        <h1>C'est quoi l'IA?</h1>
+        <p>L'IA est partout autour de nous, mais peu de gens savent vraiment l'expliquer. Ici, on voit ce que c'est, comment ça marche et ce que ça ne sait pas faire.</p>
+      </div>
+    </section>
+
+    <!-- ===================== CONTENU ===================== -->
+    <div class="page">
+      <div class="conteneur avec-sommaire">
+
+        <!-- Sommaire : chaque lien mène à une section de la page -->
+        <aside class="sommaire">
+          <p>Sur cette page</p>
+          <a href="#definition">La définition</a>
+          <a href="#types">Les types d'IA</a>
+          <a href="#apprentissage">Comment elle apprend</a>
+          <a href="#limites">Ses limites</a>
+          <a href="#titre-notes">Notes et sources</a>
+        </aside>
+
+        <div>
+          <section class="bloc" id="definition">
+            <p class="etiquette">01</p>
+            <h2>La définition</h2>
+            <p class="chapeau">L'intelligence artificielle (IA), c'est une technologie qui permet aux machines d'imiter certaines capacités humaines : apprendre, raisonner, créer du contenu ou prendre des décisions. Certains systèmes d'IA peuvent même s'adapter et s'améliorer en apprenant à partir de données.<sup class="note"><a href="#note-1" aria-label="Note 1">1</a></sup></p>
+            <p>L'idée n'est pas nouvelle. Dès 1955, le chercheur John McCarthy décrivait déjà l'IA comme la capacité d'une machine à agir d'une façon qu'on trouverait intelligente chez un humain.<sup class="note"><a href="#note-2" aria-label="Note 2">2</a></sup></p>
+            <p>Aujourd'hui, l'IA est dans ton téléphone, sur tes réseaux sociaux et dans tes jeux vidéo, mais aussi dans les hôpitaux et les écoles. À la fin de 2023, 55&nbsp;% des organisations dans le monde l'utilisaient déjà dans au moins un de leurs départements.<sup class="note"><a href="#note-1" aria-label="Note 1">1</a></sup></p>
+
+            <div class="encadre">
+              <h3>En bref</h3>
+              <p>L'IA, c'est une machine qui apprend à partir de données pour faire des tâches qui demandent normalement l'intelligence humaine.</p>
+            </div>
+          </section>
+
+          <section class="bloc" id="types">
+            <p class="etiquette">02</p>
+            <h2>Les types d'IA</h2>
+            <p>On distingue généralement deux grands types d'IA : l'IA faible et l'IA forte.<sup class="note"><a href="#note-2" aria-label="Note 2">2</a></sup></p>
+
+            <div class="duo">
+              <article class="carte carte-accent">
+                <h3>IA faible</h3>
+                <p>C'est celle qu'on utilise aujourd'hui. Elle est faite pour une tâche précise : reconnaître un visage, traduire une phrase, te recommander une vidéo ou jouer aux échecs. Elle peut être super performante dans son domaine, mais en dehors de ça, ses capacités sont limitées.</p>
+              </article>
+              <article class="carte carte-accent-2">
+                <h3>IA forte</h3>
+                <p>Elle serait capable de s'adapter à toutes sortes de problèmes et de réfléchir de façon générale, comme un humain. Les chercheurs débattent même de la possibilité qu'elle ait une forme de conscience. Pour l'instant, ça reste une idée théorique.</p>
+              </article>
+            </div>
+          </section>
+
+          <section class="bloc" id="apprentissage">
+            <p class="etiquette">03</p>
+            <h2>Comment elle apprend</h2>
+            <p>La plupart des IA actuelles fonctionnent grâce à l'apprentissage automatique. Au lieu d'écrire chaque règle à la main, on lui montre une énorme quantité d'exemples pour qu'elle trouve elle-même les régularités.<sup class="note"><a href="#note-1" aria-label="Note 1">1</a></sup></p>
+            <p>L'apprentissage profond, c'est une forme d'apprentissage automatique qui utilise des réseaux de neurones artificiels, inspirés du cerveau humain. C'est cette méthode qui a permis à l'IA de faire des pas de géant depuis les années 2010.<sup class="note"><a href="#note-3" aria-label="Note 3">3</a></sup></p>
+            <p>En gros, une IA apprend en trois étapes :</p>
+
+            <div class="etapes">
+              <div class="etape">
+                <h3>Les données</h3>
+                <p>On donne à l'IA des milliers, et même des millions d'exemples : des images, des textes ou des sons.</p>
+              </div>
+              <div class="etape">
+                <h3>L'entraînement</h3>
+                <p>L'IA analyse ces exemples et repère ce qu'ils ont en commun. Pendant son entraînement, elle ajuste ses calculs pour faire de moins en moins d'erreurs.</p>
+              </div>
+              <div class="etape">
+                <h3>La prédiction</h3>
+                <p>Une fois entraînée, elle peut analyser des choses qu'elle n'a jamais vues. Par exemple, reconnaître un chat sur une photo toute nouvelle.</p>
+              </div>
+            </div>
+
+            <!-- ✏️ À REMPLACER : pour mettre une image, remplacer le <div> par
+                 <img src="images/nom-du-fichier.jpg" alt="description de l'image"> -->
+            <figure>
+              <div class="image-a-venir">Image ou schéma à venir</div>
+              <figcaption>Légende et source de l'image à venir.</figcaption>
+            </figure>
+          </section>
+
+          <section class="bloc" id="limites">
+            <p class="etiquette">04</p>
+            <h2>Ce que l'IA ne sait pas faire</h2>
+            <p>Même si elle a l'air très intelligente, l'IA ne pense pas comme nous. Elle utilise des modèles mathématiques pour produire des résultats, sans nécessairement comprendre ce qu'ils veulent dire.<sup class="note"><a href="#note-2" aria-label="Note 2">2</a></sup></p>
+            <ul class="liste">
+              <li>Elle ne comprend pas le monde physique comme un humain le comprend.</li>
+              <li>Elle peut se tromper quand les données qu'elle reçoit sont un peu modifiées.</li>
+              <li>Elle peut reproduire les préjugés cachés dans ses données d'entraînement. Le robot conversationnel Tay, par exemple, a dû être retiré après avoir tenu des propos racistes.</li>
+              <li>Elle a de la difficulté avec les situations qui sortent de ce qu'elle connaît.</li>
+              <li>Ses réponses et ses suggestions doivent toujours être vérifiées par un humain.</li>
+            </ul>
+          </section>
+
+          <!-- ===================== NOTES DE BAS DE PAGE =====================
+               Chaque petit chiffre dans le texte (<sup class="note">) mène à la note
+               qui porte le même numéro ici. Pour ajouter une note : ajouter un <li>
+               à la fin de la liste, et un appel <sup class="note"> dans le texte. -->
+          <aside class="notes" aria-labelledby="titre-notes">
+            <h2 id="titre-notes">Notes et sources</h2>
+            <ol>
+            <li id="note-1">HEC Montréal. « Qu'est-ce que l'IA? », <em>Parcours IA</em>, dernière modification le 11 juin 2025. <a href="https://ia.hec.ca/parcours/quest-ce-que-ia/" target="_blank" rel="noopener">Consulter la source</a></li>
+            <li id="note-2">GAUDREAU, Hélène et LEMIEUX, Marie-Michèle. « L'intelligence artificielle en éducation : un aperçu des possibilités et des enjeux », Conseil supérieur de l'éducation, novembre 2020. <a href="https://www.cse.gouv.qc.ca/wp-content/uploads/2020/11/50-2113-ER-intelligence-artificielle-en-education-2.pdf" target="_blank" rel="noopener">Consulter la source</a></li>
+            <li id="note-3">BOUVIER, Vincent. « De Turing à ChatGPT, les 10 dates clés pour tout comprendre de l'Intelligence Artificielle », <em>Presse-citron</em>, 14 août 2025. <a href="https://www.presse-citron.net/de-turing-a-chatgpt-les-10-dates-cles-pour-tout-comprendre-de-lintelligence-artificielle/" target="_blank" rel="noopener">Consulter la source</a></li>
+            </ol>
+          </aside>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- ===================== PAGE PRÉCÉDENTE / PAGE SUIVANTE ===================== -->
+  <nav class="suite" aria-label="Pages précédente et suivante">
+    <div class="conteneur suite-contenu">
+      <a href="index.html"><span>← Page précédente</span><strong>Accueil</strong></a>
+      <a href="histoire.html"><span>Page suivante →</span><strong>L'histoire de l'IA</strong></a>
+    </div>
+  </nav>
+
+  <!-- ===================== PIED DE PAGE (le même sur toutes les pages) ===================== -->
+  <footer class="pied">
+    <div class="conteneur">
+      <div class="pied-grille">
+        <div>
+          <a href="index.html" class="logo"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="16" cy="16" r="14.5" stroke="#22D3EE" stroke-width="1.5"/><path d="M9.5 12.5 16 8l6.5 5-3 8.5-8.5-1.5z M16 8l3.5 13.5 M9.5 12.5l10 9" stroke="#22D3EE" stroke-width="1.2" stroke-linejoin="round"/><circle cx="9.5" cy="12.5" r="2" fill="#F5F7FA"/><circle cx="16" cy="8" r="2" fill="#F5F7FA"/><circle cx="22.5" cy="13" r="2" fill="#8B5CF6"/><circle cx="19.5" cy="21.5" r="2" fill="#F5F7FA"/><circle cx="11" cy="20" r="2" fill="#F5F7FA"/></svg><span>Le futur de l'IA</span></a>
+          <!-- ✏️ À REMPLACER : une phrase qui présente le site -->
+          <p>Texte à venir. Cette phrase marque l'emplacement du contenu final.</p>
+        </div>
+        <div>
+          <h2>Comprendre</h2>
+          <ul>
+            <li><a href="definition.html">C'est quoi l'IA?</a></li>
+            <li><a href="histoire.html">L'histoire de l'IA</a></li>
+            <li><a href="lexique.html">Lexique</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Analyser</h2>
+          <ul>
+            <li><a href="impacts.html">L'IA aujourd'hui</a></li>
+            <li><a href="dangers.html">Les dangers</a></li>
+            <li><a href="futur.html">Le futur</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Le site</h2>
+          <ul>
+            <li><a href="quiz.html">Quiz</a></li>
+            <li><a href="sources.html">Sources</a></li>
+            <li><a href="a-propos.html">À propos</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="pied-bas">Projet personnel du PEI · École secondaire Rive-Nord · 2026</p>
+    </div>
+  </footer>
+
+  <!-- Le JavaScript est chargé à la fin pour ne pas ralentir l'affichage -->
+  <script src="js/menu.js"></script>
+  <script src="js/animations.js"></script>
+</body>
+</html>

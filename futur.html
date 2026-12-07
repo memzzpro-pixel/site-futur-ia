@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<!-- ============================================================
+     LE FUTUR — futur.html
+     Le HTML structure le contenu. Le style est dans css/style.css.
+     Chercher « À REMPLACER » pour trouver chaque texte à écrire.
+     ============================================================ -->
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Le futur | Le futur de l'IA</title>
+  <meta name="description" content="Un site pour comprendre l'intelligence artificielle : son histoire, ses impacts et son futur.">
+
+  <!-- Polices de Google Fonts : Space Grotesk (titres) et Inter (texte) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+
+  <!-- Feuille de style commune à toutes les pages -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- ===================== EN-TÊTE ET MENU =====================
+       Ce bloc est le même sur toutes les pages. Seule la classe « actif »
+       change de place pour indiquer la page où l'on se trouve. -->
+  <header class="entete">
+    <div class="conteneur entete-contenu">
+      <a href="index.html" class="logo"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="16" cy="16" r="14.5" stroke="#22D3EE" stroke-width="1.5"/><path d="M9.5 12.5 16 8l6.5 5-3 8.5-8.5-1.5z M16 8l3.5 13.5 M9.5 12.5l10 9" stroke="#22D3EE" stroke-width="1.2" stroke-linejoin="round"/><circle cx="9.5" cy="12.5" r="2" fill="#F5F7FA"/><circle cx="16" cy="8" r="2" fill="#F5F7FA"/><circle cx="22.5" cy="13" r="2" fill="#8B5CF6"/><circle cx="19.5" cy="21.5" r="2" fill="#F5F7FA"/><circle cx="11" cy="20" r="2" fill="#F5F7FA"/></svg><span>Le futur de l'IA</span></a>
+
+      <!-- Bouton « hamburger » : visible seulement sur cellulaire -->
+      <button class="bouton-menu" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="menu" id="menu" aria-label="Navigation principale">
+        <ul class="menu-liste">
+        <li><a href="index.html" class="menu-lien">Accueil</a></li>
+        <li class="menu-groupe">
+          <button class="menu-lien menu-bouton" aria-expanded="false">Comprendre <svg viewBox="0 0 10 10" fill="none" aria-hidden="true"><path d="M1.5 3.5 5 7l3.5-3.5" stroke="currentColor" stroke-width="1.5"/></svg></button>
+          <ul class="sous-menu">
+            <li><a href="definition.html">C'est quoi l'IA?</a></li>
+            <li><a href="histoire.html">L'histoire de l'IA</a></li>
+            <li><a href="lexique.html">Lexique</a></li>
+          </ul>
+        </li>
+        <li class="menu-groupe">
+          <button class="menu-lien menu-bouton" aria-expanded="false">Impacts <svg viewBox="0 0 10 10" fill="none" aria-hidden="true"><path d="M1.5 3.5 5 7l3.5-3.5" stroke="currentColor" stroke-width="1.5"/></svg></button>
+          <ul class="sous-menu">
+            <li><a href="impacts.html">L'IA aujourd'hui</a></li>
+            <li><a href="dangers.html">Les dangers</a></li>
+          </ul>
+        </li>
+        <li><a href="futur.html" class="menu-lien actif" aria-current="page">Le futur</a></li>
+        <li><a href="quiz.html" class="menu-lien">Quiz</a></li>
+        <li class="menu-fin"><a href="a-propos.html" class="bouton bouton-contour bouton-petit">À propos</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===================== BANDEAU DE TITRE ===================== -->
+    <section class="bandeau">
+      <div class="conteneur">
+        <p class="etiquette">Et demain?</p>
+        <h1>Le futur</h1>
+        <p>L'IA avance vite, et personne ne sait exactement où elle va s'arrêter. Voici ce qu'elle pourrait devenir, ce qu'en pensent les jeunes et ce que je retiens de mes recherches.</p>
+      </div>
+    </section>
+
+    <!-- ===================== CONTENU ===================== -->
+    <div class="page">
+      <div class="conteneur">
+
+        <!-- ---------- Ce que l'IA pourrait devenir ---------- -->
+        <section class="edito">
+          <div class="edito-marge">
+            <p class="etiquette">01</p>
+            <h2>Ce que l'IA pourrait devenir</h2>
+          </div>
+          <div>
+            <article class="scenario">
+              <p class="scenario-numero">01</p>
+              <div>
+                <h3>L'IA partout dans notre quotidien</h3>
+                <p>L'IA évolue rapidement et devrait bientôt faire partie intégrante de notre quotidien et du monde du travail. Les nouveaux modèles sont de plus en plus performants et accessibles, et ils comprennent plusieurs types de données à la fois : du texte, la voix et des images.<sup class="note"><a href="#note-1" aria-label="Note 1">1</a></sup></p>
+              </div>
+            </article>
+            <article class="scenario">
+              <p class="scenario-numero">02</p>
+              <div>
+                <h3>Un travail transformé</h3>
+                <p>L'IA pourrait automatiser de nombreuses tâches et transformer des secteurs entiers, comme la santé, la finance ou les transports.<sup class="note"><a href="#note-1" aria-label="Note 1">1</a></sup> Selon l'OCDE, environ 34&nbsp;% des emplois seront profondément transformés par l'automatisation.<sup class="note"><a href="#note-2" aria-label="Note 2">2</a></sup> Mais pour l'instant, l'IA ne remplace pas la créativité ni le jugement humain.<sup class="note"><a href="#note-3" aria-label="Note 3">3</a></sup></p>
+              </div>
+            </article>
+            <article class="scenario">
+              <p class="scenario-numero">03</p>
+              <div>
+                <h3>Des risques à surveiller</h3>
+                <p>Plus l'IA devient puissante, plus il faut surveiller ses risques : l'éthique, la sécurité des données et l'impact sur l'emploi.<sup class="note"><a href="#note-1" aria-label="Note 1">1</a></sup> C'est pour ça qu'une centaine d'experts de partout dans le monde ont uni leurs efforts pour mieux comprendre ces risques et trouver comment les réduire.<sup class="note"><a href="#note-4" aria-label="Note 4">4</a></sup></p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- ---------- Idée clé en grand ----------
+             ✏️ Pour une vraie citation : copier une phrase EXACTE d'une source,
+             la mettre entre « », et indiquer l'auteur et la page dans <cite>. -->
+        <figure class="citation">
+          <blockquote>Il faut éduquer les gens à l'IA autant qu'avec l'IA, pour qu'elle ne reste pas une boîte noire.</blockquote>
+          <cite>Idée tirée du Conseil supérieur de l'éducation (2020)<sup class="note"><a href="#note-2" aria-label="Note 2">2</a></sup></cite>
+        </figure>
+
+        <!-- ---------- L'avis des jeunes ---------- -->
+        <section class="edito">
+          <div class="edito-marge">
+            <p class="etiquette">02</p>
+            <h2>Ce qu'en pensent les jeunes</h2>
+          </div>
+          <div>
+            <p class="chapeau">Les jeunes de la génération Z ont une relation compliquée avec l'IA : ils l'utilisent beaucoup, mais ils s'en méfient de plus en plus.<sup class="note"><a href="#note-5" aria-label="Note 5">5</a></sup></p>
+            <p style="margin-top: 16px; color: #25354F; max-width: 60ch;">Plusieurs ont peur qu'elle diminue leur autonomie, leur créativité et leurs capacités intellectuelles en faisant les choses à leur place. Ils s'inquiètent aussi de son impact sur l'environnement, de la protection de leurs données, de la disparition de certains emplois et de la désinformation. En même temps, ils sentent une grosse pression pour apprendre à l'utiliser, de peur d'être désavantagés à l'école ou au travail.<sup class="note"><a href="#note-5" aria-label="Note 5">5</a></sup></p>
+            <div class="encadre">
+              <h3>Ni pour, ni contre</h3>
+              <p>Les jeunes ne sont ni complètement technophiles, ni complètement technophobes : ils reconnaissent les avantages de l'IA, mais ils remettent en question la place de plus en plus grande qu'elle prend dans la société.<sup class="note"><a href="#note-5" aria-label="Note 5">5</a></sup></p>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </div>
+
+    <!-- ===================== SECTION FONCÉE : ma conclusion =====================
+         ✏️ C'est TA conclusion : réécris-la avec ton propre avis. -->
+    <section class="section-nuit">
+      <div class="conteneur">
+        <p class="etiquette">Ma conclusion</p>
+        <h2>Ce que je retiens</h2>
+        <p>Après mes recherches, je retiens que l'IA n'est ni bonne ni mauvaise en soi : tout dépend de la façon dont on l'utilise. Elle peut aider les élèves, les médecins et les travailleurs, mais elle comporte aussi de vrais risques, comme les biais, la désinformation et la perte de contrôle sur nos données.</p>
+        <p style="margin-top: 16px;">Pour moi, la clé, c'est de comprendre comment elle fonctionne, de toujours vérifier ce qu'elle produit et de garder l'humain au centre des décisions. C'est exactement pour ça que j'ai créé ce site.</p>
+        <p style="margin-top: 28px;"><a href="quiz.html" class="bouton bouton-principal">Tester mes connaissances <span aria-hidden="true">→</span></a></p>
+      </div>
+    </section>
+
+    <!-- Les notes sont dans une zone claire, sous la section foncée -->
+    <div class="page page-notes">
+      <div class="conteneur">
+        <!-- ===================== NOTES DE BAS DE PAGE =====================
+             Chaque petit chiffre dans le texte (<sup class="note">) mène à la note
+             qui porte le même numéro ici. -->
+        <aside class="notes" aria-labelledby="titre-notes">
+          <h2 id="titre-notes">Notes et sources</h2>
+          <ol>
+            <li id="note-1">MUCCI, Tim. « L'avenir de l'intelligence artificielle », <em>IBM Think</em>, 2024. <a href="https://www.ibm.com/fr-fr/think/insights/artificial-intelligence-future" target="_blank" rel="noopener">Consulter la source</a></li>
+            <li id="note-2">GAUDREAU, Hélène et LEMIEUX, Marie-Michèle. « L'intelligence artificielle en éducation : un aperçu des possibilités et des enjeux », Conseil supérieur de l'éducation, novembre 2020. <a href="https://www.cse.gouv.qc.ca/wp-content/uploads/2020/11/50-2113-ER-intelligence-artificielle-en-education-2.pdf" target="_blank" rel="noopener">Consulter la source</a></li>
+            <li id="note-3">BUCHANAN, Larry et PARIS, Francesca. « Treize usages de l'IA au travail », <em>La Presse</em>, 7 octobre 2025. <a href="https://www.lapresse.ca/affaires/2025-10-07/vie-au-travail/treize-usages-de-l-ia-au-travail.php" target="_blank" rel="noopener">Consulter la source</a></li>
+            <li id="note-4">Institut national de santé publique du Québec. « Veille | Rapport international sur la sécurité de l'intelligence artificielle » (rapport de Y. Bengio et al., 2025). <a href="https://www.inspq.qc.ca/veille-documentaire/rapport-intelligence-artificielle" target="_blank" rel="noopener">Consulter la source</a></li>
+            <li id="note-5">GROGUHÉ, Marissa. « Le Z contre l'IA », <em>La Presse+</em>, 31 mai 2026. <a href="https://plus.lapresse.ca/screens/f34d2a8a-c6ca-4f0c-866a-354482365c04__7C___0.html" target="_blank" rel="noopener">Consulter la source</a></li>
+          </ol>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <!-- ===================== PAGE PRÉCÉDENTE / PAGE SUIVANTE ===================== -->
+  <nav class="suite" aria-label="Pages précédente et suivante">
+    <div class="conteneur suite-contenu">
+      <a href="dangers.html"><span>← Page précédente</span><strong>Les dangers</strong></a>
+      <a href="quiz.html"><span>Page suivante →</span><strong>Quiz</strong></a>
+    </div>
+  </nav>
+
+  <!-- ===================== PIED DE PAGE (le même sur toutes les pages) ===================== -->
+  <footer class="pied">
+    <div class="conteneur">
+      <div class="pied-grille">
+        <div>
+          <a href="index.html" class="logo"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="16" cy="16" r="14.5" stroke="#22D3EE" stroke-width="1.5"/><path d="M9.5 12.5 16 8l6.5 5-3 8.5-8.5-1.5z M16 8l3.5 13.5 M9.5 12.5l10 9" stroke="#22D3EE" stroke-width="1.2" stroke-linejoin="round"/><circle cx="9.5" cy="12.5" r="2" fill="#F5F7FA"/><circle cx="16" cy="8" r="2" fill="#F5F7FA"/><circle cx="22.5" cy="13" r="2" fill="#8B5CF6"/><circle cx="19.5" cy="21.5" r="2" fill="#F5F7FA"/><circle cx="11" cy="20" r="2" fill="#F5F7FA"/></svg><span>Le futur de l'IA</span></a>
+          <!-- ✏️ À REMPLACER : une phrase qui présente le site -->
+          <p>Texte à venir. Cette phrase marque l'emplacement du contenu final.</p>
+        </div>
+        <div>
+          <h2>Comprendre</h2>
+          <ul>
+            <li><a href="definition.html">C'est quoi l'IA?</a></li>
+            <li><a href="histoire.html">L'histoire de l'IA</a></li>
+            <li><a href="lexique.html">Lexique</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Analyser</h2>
+          <ul>
+            <li><a href="impacts.html">L'IA aujourd'hui</a></li>
+            <li><a href="dangers.html">Les dangers</a></li>
+            <li><a href="futur.html">Le futur</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Le site</h2>
+          <ul>
+            <li><a href="quiz.html">Quiz</a></li>
+            <li><a href="sources.html">Sources</a></li>
+            <li><a href="a-propos.html">À propos</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="pied-bas">Projet personnel du PEI · École secondaire Rive-Nord · 2026</p>
+    </div>
+  </footer>
+
+  <!-- Le JavaScript est chargé à la fin pour ne pas ralentir l'affichage -->
+  <script src="js/menu.js"></script>
+  <script src="js/animations.js"></script>
+</body>
+</html>

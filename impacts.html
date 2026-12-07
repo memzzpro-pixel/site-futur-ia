@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<!-- ============================================================
+     L'IA AUJOURD'HUI — impacts.html
+     Le HTML structure le contenu. Le style est dans css/style.css.
+     Chercher « À REMPLACER » pour trouver chaque texte à écrire.
+     ============================================================ -->
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>L'IA aujourd'hui | Le futur de l'IA</title>
+  <meta name="description" content="Un site pour comprendre l'intelligence artificielle : son histoire, ses impacts et son futur.">
+
+  <!-- Polices de Google Fonts : Space Grotesk (titres) et Inter (texte) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+
+  <!-- Feuille de style commune à toutes les pages -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- ===================== EN-TÊTE ET MENU =====================
+       Ce bloc est le même sur toutes les pages. Seule la classe « actif »
+       change de place pour indiquer la page où l'on se trouve. -->
+  <header class="entete">
+    <div class="conteneur entete-contenu">
+      <a href="index.html" class="logo"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="16" cy="16" r="14.5" stroke="#22D3EE" stroke-width="1.5"/><path d="M9.5 12.5 16 8l6.5 5-3 8.5-8.5-1.5z M16 8l3.5 13.5 M9.5 12.5l10 9" stroke="#22D3EE" stroke-width="1.2" stroke-linejoin="round"/><circle cx="9.5" cy="12.5" r="2" fill="#F5F7FA"/><circle cx="16" cy="8" r="2" fill="#F5F7FA"/><circle cx="22.5" cy="13" r="2" fill="#8B5CF6"/><circle cx="19.5" cy="21.5" r="2" fill="#F5F7FA"/><circle cx="11" cy="20" r="2" fill="#F5F7FA"/></svg><span>Le futur de l'IA</span></a>
+
+      <!-- Bouton « hamburger » : visible seulement sur cellulaire -->
+      <button class="bouton-menu" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="menu" id="menu" aria-label="Navigation principale">
+        <ul class="menu-liste">
+        <li><a href="index.html" class="menu-lien">Accueil</a></li>
+        <li class="menu-groupe">
+          <button class="menu-lien menu-bouton" aria-expanded="false">Comprendre <svg viewBox="0 0 10 10" fill="none" aria-hidden="true"><path d="M1.5 3.5 5 7l3.5-3.5" stroke="currentColor" stroke-width="1.5"/></svg></button>
+          <ul class="sous-menu">
+            <li><a href="definition.html">C'est quoi l'IA?</a></li>
+            <li><a href="histoire.html">L'histoire de l'IA</a></li>
+            <li><a href="lexique.html">Lexique</a></li>
+          </ul>
+        </li>
+        <li class="menu-groupe">
+          <button class="menu-lien menu-bouton actif" aria-expanded="false">Impacts <svg viewBox="0 0 10 10" fill="none" aria-hidden="true"><path d="M1.5 3.5 5 7l3.5-3.5" stroke="currentColor" stroke-width="1.5"/></svg></button>
+          <ul class="sous-menu">
+            <li><a href="impacts.html" class="actif" aria-current="page">L'IA aujourd'hui</a></li>
+            <li><a href="dangers.html">Les dangers</a></li>
+          </ul>
+        </li>
+        <li><a href="futur.html" class="menu-lien">Le futur</a></li>
+        <li><a href="quiz.html" class="menu-lien">Quiz</a></li>
+        <li class="menu-fin"><a href="a-propos.html" class="bouton bouton-contour bouton-petit">À propos</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===================== BANDEAU DE TITRE ===================== -->
+    <section class="bandeau">
+      <div class="conteneur">
+        <p class="etiquette">Impacts · 01</p>
+        <h1>L'IA aujourd'hui</h1>
+        <p>L'IA, ce n'est plus de la science-fiction : on l'utilise déjà dans les écoles, les hôpitaux et les milieux de travail. Voici ce qu'elle change, en bien comme en moins bien.</p>
+      </div>
+    </section>
+
+    <!-- ===================== CONTENU ===================== -->
+    <div class="page">
+      <div class="conteneur">
+
+        <!-- Liens rapides vers les trois domaines -->
+        <nav class="onglets" aria-label="Domaines">
+          <a href="#education">Éducation</a>
+          <a href="#medecine">Médecine</a>
+          <a href="#travail">Travail</a>
+        </nav>
+
+        <!-- ---------- ÉDUCATION ---------- -->
+        <section class="bloc" id="education">
+          <div class="domaine-entete">
+            <div>
+              <p class="etiquette">01</p>
+              <h2>Éducation</h2>
+            </div>
+            <div>
+              <p>À l'école, l'IA peut s'adapter au niveau de chaque élève et alléger le travail des enseignants. Mais elle soulève aussi des questions sur l'utilisation de nos données et sur notre autonomie.<sup class="note"><a href="#note-1" aria-label="Note 1">1</a></sup></p>
+            </div>
+          </div>
+
+          <div class="duo">
+            <article class="carte carte-accent">
+              <h3><span class="pastille pastille-plus" aria-hidden="true">+</span> Avantages</h3>
+              <ul class="points">
+                <li>Elle peut adapter l'enseignement en temps réel, selon le niveau et les besoins de chaque élève.</li>
+                <li>Elle permet un suivi personnalisé grâce à des tuteurs intelligents et à des applications comme Duolingo.</li>
+                <li>Elle peut libérer les enseignants de certaines tâches répétitives, comme une partie de l'évaluation.<sup class="note"><a href="#note-1" aria-label="Note 1">1</a></sup></li>
+              </ul>
+            </article>
+            <article class="carte carte-accent-2">
+              <h3><span class="pastille pastille-moins" aria-hidden="true">−</span> Inconvénients</h3>
+              <ul class="points">
+                <li>Le profilage des élèves risque d'uniformiser leurs parcours.</li>
+                <li>L'utilisation des données personnelles des élèves entraîne des risques de biais, de discrimination et d'inégalités.<sup class="note"><a href="#note-1" aria-label="Note 1">1</a></sup></li>
+                <li>Plusieurs jeunes ont peur que l'IA diminue leur autonomie et leur créativité en faisant les choses à leur place.<sup class="note"><a href="#note-2" aria-label="Note 2">2</a></sup></li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="encadre">
+            <h3>Exemple concret</h3>
+            <p>Selon le Conseil supérieur de l'éducation, l'enseignement ferait partie des cinq métiers les moins menacés par l'automatisation. Par contre, le rôle de l'enseignant va changer : il deviendra davantage un guide et un accompagnateur.<sup class="note"><a href="#note-1" aria-label="Note 1">1</a></sup></p>
+          </div>
+        </section>
+        <!-- ---------- MÉDECINE ---------- -->
+        <section class="bloc" id="medecine">
+          <div class="domaine-entete">
+            <div>
+              <p class="etiquette">02</p>
+              <h2>Médecine</h2>
+            </div>
+            <div>
+              <p>En médecine, l'IA vient à peine d'arriver, et la plupart des médecins sont encore en train de l'apprivoiser. Elle peut les aider, mais elle ne remplace pas leur jugement.<sup class="note"><a href="#note-3" aria-label="Note 3">3</a></sup></p>
+            </div>
+          </div>
+
+          <div class="duo">
+            <article class="carte carte-accent">
+              <h3><span class="pastille pastille-plus" aria-hidden="true">+</span> Avantages</h3>
+              <ul class="points">
+                <li>Elle sert d'outil d'aide à la décision, au même titre qu'un examen ou un test.<sup class="note"><a href="#note-3" aria-label="Note 3">3</a></sup></li>
+                <li>Elle peut automatiser des tâches répétitives, comme la prise de notes médicales, et faire gagner du temps.<sup class="note"><a href="#note-4" aria-label="Note 4">4</a></sup></li>
+                <li>Elle pourrait transformer tout le secteur de la santé dans les prochaines années.<sup class="note"><a href="#note-5" aria-label="Note 5">5</a></sup></li>
+              </ul>
+            </article>
+            <article class="carte carte-accent-2">
+              <h3><span class="pastille pastille-moins" aria-hidden="true">−</span> Inconvénients</h3>
+              <ul class="points">
+                <li>Une IA entraînée avec des données biaisées pourrait discriminer certains patients.<sup class="note"><a href="#note-3" aria-label="Note 3">3</a></sup></li>
+                <li>Les données des patients peuvent se retrouver chez la compagnie qui a créé l'IA, parfois dans un pays où la vie privée est moins protégée qu'au Canada.</li>
+                <li>Certains outils fonctionnent comme une boîte noire : on ne peut pas expliquer leurs résultats.<sup class="note"><a href="#note-3" aria-label="Note 3">3</a></sup></li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="encadre">
+            <h3>Exemple concret</h3>
+            <p>Le Collège des médecins du Québec donne cet exemple : un radiologiste qui signe un rapport produit par l'IA sans le vérifier est responsable si l'IA s'est trompée. Peu importe l'outil, c'est le médecin qui reste responsable de ses décisions.<sup class="note"><a href="#note-3" aria-label="Note 3">3</a></sup></p>
+          </div>
+        </section>
+        <!-- ---------- TRAVAIL ---------- -->
+        <section class="bloc" id="travail">
+          <div class="domaine-entete">
+            <div>
+              <p class="etiquette">03</p>
+              <h2>Travail</h2>
+            </div>
+            <div>
+              <p>Restaurateurs, médecins, enseignants, artistes, avocats : plein de gens utilisent déjà l'IA au travail pour gagner du temps, s'organiser ou trouver des idées.<sup class="note"><a href="#note-4" aria-label="Note 4">4</a></sup></p>
+            </div>
+          </div>
+
+          <div class="duo">
+            <article class="carte carte-accent">
+              <h3><span class="pastille pastille-plus" aria-hidden="true">+</span> Avantages</h3>
+              <ul class="points">
+                <li>Elle automatise les tâches répétitives, comme la rédaction de documents ou l'analyse de données.<sup class="note"><a href="#note-4" aria-label="Note 4">4</a></sup></li>
+                <li>Elle peut améliorer la productivité des entreprises.<sup class="note"><a href="#note-5" aria-label="Note 5">5</a>, <a href="#note-6" aria-label="Note 6">6</a></sup></li>
+                <li>Elle aide à mieux organiser son travail et à trouver de nouvelles idées.<sup class="note"><a href="#note-4" aria-label="Note 4">4</a></sup></li>
+              </ul>
+            </article>
+            <article class="carte carte-accent-2">
+              <h3><span class="pastille pastille-moins" aria-hidden="true">−</span> Inconvénients</h3>
+              <ul class="points">
+                <li>Selon l'OCDE, environ 14&nbsp;% des emplois risquent de disparaître à cause de l'automatisation, et 34&nbsp;% seront profondément transformés.</li>
+                <li>Les personnes les moins scolarisées seraient les plus touchées.<sup class="note"><a href="#note-1" aria-label="Note 1">1</a></sup></li>
+                <li>L'IA fait encore des erreurs, et elle ne remplace pas la créativité, le jugement et les compétences humaines.<sup class="note"><a href="#note-4" aria-label="Note 4">4</a></sup></li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="encadre">
+            <h3>Exemple concret</h3>
+            <p>Un article de La Presse présente treize façons dont des travailleurs utilisent l'IA, des restaurateurs aux avocats. Leur constat : l'IA leur fait gagner du temps, mais elle ne remplace pas leur jugement.<sup class="note"><a href="#note-4" aria-label="Note 4">4</a></sup></p>
+          </div>
+        </section>
+          <!-- ===================== NOTES DE BAS DE PAGE =====================
+               Chaque petit chiffre dans le texte (<sup class="note">) mène à la note
+               qui porte le même numéro ici. Pour ajouter une note : ajouter un <li>
+               à la fin de la liste, et un appel <sup class="note"> dans le texte. -->
+          <aside class="notes" aria-labelledby="titre-notes">
+            <h2 id="titre-notes">Notes et sources</h2>
+            <ol>
+              <li id="note-1">GAUDREAU, Hélène et LEMIEUX, Marie-Michèle. « L'intelligence artificielle en éducation : un aperçu des possibilités et des enjeux », Conseil supérieur de l'éducation, novembre 2020. <a href="https://www.cse.gouv.qc.ca/wp-content/uploads/2020/11/50-2113-ER-intelligence-artificielle-en-education-2.pdf" target="_blank" rel="noopener">Consulter la source</a></li>
+              <li id="note-2">GROGUHÉ, Marissa. « Le Z contre l'IA », <em>La Presse+</em>, 31 mai 2026. <a href="https://plus.lapresse.ca/screens/f34d2a8a-c6ca-4f0c-866a-354482365c04__7C___0.html" target="_blank" rel="noopener">Consulter la source</a></li>
+              <li id="note-3">Collège des médecins du Québec. « Pistes de réflexion sur l'intelligence artificielle », juin 2024. <a href="https://cms.cmq.org/files/documents/Fiches/fiche-ia-01-piste-reflexion.pdf" target="_blank" rel="noopener">Consulter la source</a></li>
+              <li id="note-4">BUCHANAN, Larry et PARIS, Francesca. « Treize usages de l'IA au travail », <em>La Presse</em>, 7 octobre 2025. <a href="https://www.lapresse.ca/affaires/2025-10-07/vie-au-travail/treize-usages-de-l-ia-au-travail.php" target="_blank" rel="noopener">Consulter la source</a></li>
+              <li id="note-5">MUCCI, Tim. « L'avenir de l'intelligence artificielle », <em>IBM Think</em>, 2024. <a href="https://www.ibm.com/fr-fr/think/insights/artificial-intelligence-future" target="_blank" rel="noopener">Consulter la source</a></li>
+              <li id="note-6">LEPAISANT, Sabine. « L'intelligence artificielle : de ses origines à l'émergence de l'IA générative », Société Générale Private Banking, juillet 2024. <a href="https://www.privatebanking.societegenerale.com/fr/actualites/intelligence-artificelle-generative-202407/" target="_blank" rel="noopener">Consulter la source</a></li>
+            </ol>
+          </aside>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- ===================== PAGE PRÉCÉDENTE / PAGE SUIVANTE ===================== -->
+  <nav class="suite" aria-label="Pages précédente et suivante">
+    <div class="conteneur suite-contenu">
+      <a href="histoire.html"><span>← Page précédente</span><strong>L'histoire de l'IA</strong></a>
+      <a href="dangers.html"><span>Page suivante →</span><strong>Les dangers</strong></a>
+    </div>
+  </nav>
+
+  <!-- ===================== PIED DE PAGE (le même sur toutes les pages) ===================== -->
+  <footer class="pied">
+    <div class="conteneur">
+      <div class="pied-grille">
+        <div>
+          <a href="index.html" class="logo"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="16" cy="16" r="14.5" stroke="#22D3EE" stroke-width="1.5"/><path d="M9.5 12.5 16 8l6.5 5-3 8.5-8.5-1.5z M16 8l3.5 13.5 M9.5 12.5l10 9" stroke="#22D3EE" stroke-width="1.2" stroke-linejoin="round"/><circle cx="9.5" cy="12.5" r="2" fill="#F5F7FA"/><circle cx="16" cy="8" r="2" fill="#F5F7FA"/><circle cx="22.5" cy="13" r="2" fill="#8B5CF6"/><circle cx="19.5" cy="21.5" r="2" fill="#F5F7FA"/><circle cx="11" cy="20" r="2" fill="#F5F7FA"/></svg><span>Le futur de l'IA</span></a>
+          <!-- ✏️ À REMPLACER : une phrase qui présente le site -->
+          <p>Texte à venir. Cette phrase marque l'emplacement du contenu final.</p>
+        </div>
+        <div>
+          <h2>Comprendre</h2>
+          <ul>
+            <li><a href="definition.html">C'est quoi l'IA?</a></li>
+            <li><a href="histoire.html">L'histoire de l'IA</a></li>
+            <li><a href="lexique.html">Lexique</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Analyser</h2>
+          <ul>
+            <li><a href="impacts.html">L'IA aujourd'hui</a></li>
+            <li><a href="dangers.html">Les dangers</a></li>
+            <li><a href="futur.html">Le futur</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Le site</h2>
+          <ul>
+            <li><a href="quiz.html">Quiz</a></li>
+            <li><a href="sources.html">Sources</a></li>
+            <li><a href="a-propos.html">À propos</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="pied-bas">Projet personnel du PEI · École secondaire Rive-Nord · 2026</p>
+    </div>
+  </footer>
+
+  <!-- Le JavaScript est chargé à la fin pour ne pas ralentir l'affichage -->
+  <script src="js/menu.js"></script>
+  <script src="js/animations.js"></script>
+</body>
+</html>

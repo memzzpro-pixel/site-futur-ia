@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<!-- ============================================================
+     ACCUEIL — index.html
+     Le HTML structure le contenu. Le style est dans css/style.css.
+     Chercher « À REMPLACER » pour trouver chaque texte à écrire.
+     ============================================================ -->
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Le futur de l'IA</title>
+  <meta name="description" content="Un site pour comprendre l'intelligence artificielle : son histoire, ses impacts et son futur.">
+
+  <!-- Polices de Google Fonts : Space Grotesk (titres) et Inter (texte) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+
+  <!-- Feuille de style commune à toutes les pages -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- ===================== EN-TÊTE ET MENU =====================
+       Ce bloc est le même sur toutes les pages. Seule la classe « actif »
+       change de place pour indiquer la page où l'on se trouve. -->
+  <header class="entete">
+    <div class="conteneur entete-contenu">
+      <a href="index.html" class="logo"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="16" cy="16" r="14.5" stroke="#22D3EE" stroke-width="1.5"/><path d="M9.5 12.5 16 8l6.5 5-3 8.5-8.5-1.5z M16 8l3.5 13.5 M9.5 12.5l10 9" stroke="#22D3EE" stroke-width="1.2" stroke-linejoin="round"/><circle cx="9.5" cy="12.5" r="2" fill="#F5F7FA"/><circle cx="16" cy="8" r="2" fill="#F5F7FA"/><circle cx="22.5" cy="13" r="2" fill="#8B5CF6"/><circle cx="19.5" cy="21.5" r="2" fill="#F5F7FA"/><circle cx="11" cy="20" r="2" fill="#F5F7FA"/></svg><span>Le futur de l'IA</span></a>
+
+      <!-- Bouton « hamburger » : visible seulement sur cellulaire -->
+      <button class="bouton-menu" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="menu" id="menu" aria-label="Navigation principale">
+        <ul class="menu-liste">
+        <li><a href="index.html" class="menu-lien actif" aria-current="page">Accueil</a></li>
+        <li class="menu-groupe">
+          <button class="menu-lien menu-bouton" aria-expanded="false">Comprendre <svg viewBox="0 0 10 10" fill="none" aria-hidden="true"><path d="M1.5 3.5 5 7l3.5-3.5" stroke="currentColor" stroke-width="1.5"/></svg></button>
+          <ul class="sous-menu">
+            <li><a href="definition.html">C'est quoi l'IA?</a></li>
+            <li><a href="histoire.html">L'histoire de l'IA</a></li>
+            <li><a href="lexique.html">Lexique</a></li>
+          </ul>
+        </li>
+        <li class="menu-groupe">
+          <button class="menu-lien menu-bouton" aria-expanded="false">Impacts <svg viewBox="0 0 10 10" fill="none" aria-hidden="true"><path d="M1.5 3.5 5 7l3.5-3.5" stroke="currentColor" stroke-width="1.5"/></svg></button>
+          <ul class="sous-menu">
+            <li><a href="impacts.html">L'IA aujourd'hui</a></li>
+            <li><a href="dangers.html">Les dangers</a></li>
+          </ul>
+        </li>
+        <li><a href="futur.html" class="menu-lien">Le futur</a></li>
+        <li><a href="quiz.html" class="menu-lien">Quiz</a></li>
+        <li class="menu-fin"><a href="a-propos.html" class="bouton bouton-contour bouton-petit">À propos</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===================== HERO : titre + illustration ===================== -->
+    <section class="hero">
+      <div class="conteneur hero-contenu">
+        <div>
+          <p class="etiquette">Projet personnel du PEI</p>
+          <h1>Le futur de l'<em>intelligence artificielle</em></h1>
+          <!-- ✏️ À REMPLACER : le sous-titre de l'accueil -->
+          <p class="hero-sous-titre">Texte à venir. Cette phrase marque l'emplacement du contenu final.</p>
+          <a href="definition.html" class="bouton bouton-principal">Explorer le site <span aria-hidden="true">→</span></a>
+        </div>
+
+        <!-- Illustration animée, dessinée par js/reseau.js -->
+        <div class="hero-visuel" aria-hidden="true">
+          <canvas id="reseau"></canvas>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== LES TROIS THÈMES DU SITE ===================== -->
+    <section class="themes">
+      <div class="conteneur themes-grille">
+          <article class="theme">
+            <p class="theme-numero">01</p>
+            <h2>Comprendre l'IA</h2>
+            <!-- ✏️ À REMPLACER : une phrase qui présente ce thème -->
+            <p>Texte à venir. Cette phrase marque l'emplacement du contenu final.</p>
+            <ul class="theme-liens">
+              <li><a href="definition.html">C'est quoi l'IA?</a></li>
+              <li><a href="histoire.html">L'histoire de l'IA</a></li>
+              <li><a href="lexique.html">Lexique</a></li>
+            </ul>
+          </article>
+          <article class="theme">
+            <p class="theme-numero">02</p>
+            <h2>Analyser ses impacts</h2>
+            <!-- ✏️ À REMPLACER : une phrase qui présente ce thème -->
+            <p>Texte à venir. Cette phrase marque l'emplacement du contenu final.</p>
+            <ul class="theme-liens">
+              <li><a href="impacts.html">L'IA aujourd'hui</a></li>
+              <li><a href="dangers.html">Les dangers</a></li>
+              <li><a href="futur.html">Le futur</a></li>
+            </ul>
+          </article>
+          <article class="theme">
+            <p class="theme-numero">03</p>
+            <h2>Tester et approfondir</h2>
+            <!-- ✏️ À REMPLACER : une phrase qui présente ce thème -->
+            <p>Texte à venir. Cette phrase marque l'emplacement du contenu final.</p>
+            <ul class="theme-liens">
+              <li><a href="quiz.html">Quiz</a></li>
+              <li><a href="sources.html">Sources</a></li>
+              <li><a href="a-propos.html">À propos</a></li>
+            </ul>
+          </article>
+      </div>
+    </section>
+
+    <!-- ===================== LA STATISTIQUE EN GRAND ===================== -->
+    <section class="stat">
+      <div class="conteneur stat-contenu">
+        <p class="stat-chiffre">4&nbsp;%</p>
+        <div class="stat-texte">
+          <!-- ✏️ À REMPLACER : la phrase qui explique la statistique -->
+          <h2>des Canadiens se sentent capables d'expliquer ce qu'est l'IA.</h2>
+          <!-- ✏️ À REMPLACER : une phrase qui fait le lien avec le but du site -->
+          <p>Texte à venir. Cette phrase marque l'emplacement du contenu final.</p>
+          <!-- ✏️ À REMPLACER : la référence exacte (source 8) -->
+          <p class="stat-source">Source : référence à ajouter.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== PIED DE PAGE (le même sur toutes les pages) ===================== -->
+  <footer class="pied">
+    <div class="conteneur">
+      <div class="pied-grille">
+        <div>
+          <a href="index.html" class="logo"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="16" cy="16" r="14.5" stroke="#22D3EE" stroke-width="1.5"/><path d="M9.5 12.5 16 8l6.5 5-3 8.5-8.5-1.5z M16 8l3.5 13.5 M9.5 12.5l10 9" stroke="#22D3EE" stroke-width="1.2" stroke-linejoin="round"/><circle cx="9.5" cy="12.5" r="2" fill="#F5F7FA"/><circle cx="16" cy="8" r="2" fill="#F5F7FA"/><circle cx="22.5" cy="13" r="2" fill="#8B5CF6"/><circle cx="19.5" cy="21.5" r="2" fill="#F5F7FA"/><circle cx="11" cy="20" r="2" fill="#F5F7FA"/></svg><span>Le futur de l'IA</span></a>
+          <!-- ✏️ À REMPLACER : une phrase qui présente le site -->
+          <p>Texte à venir. Cette phrase marque l'emplacement du contenu final.</p>
+        </div>
+        <div>
+          <h2>Comprendre</h2>
+          <ul>
+            <li><a href="definition.html">C'est quoi l'IA?</a></li>
+            <li><a href="histoire.html">L'histoire de l'IA</a></li>
+            <li><a href="lexique.html">Lexique</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Analyser</h2>
+          <ul>
+            <li><a href="impacts.html">L'IA aujourd'hui</a></li>
+            <li><a href="dangers.html">Les dangers</a></li>
+            <li><a href="futur.html">Le futur</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Le site</h2>
+          <ul>
+            <li><a href="quiz.html">Quiz</a></li>
+            <li><a href="sources.html">Sources</a></li>
+            <li><a href="a-propos.html">À propos</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="pied-bas">Projet personnel du PEI · École secondaire Rive-Nord · 2026</p>
+    </div>
+  </footer>
+
+  <!-- Le JavaScript est chargé à la fin pour ne pas ralentir l'affichage -->
+  <script src="js/menu.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/reseau.js"></script>
+</body>
+</html>
