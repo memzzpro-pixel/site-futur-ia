@@ -987,3 +987,6 @@ main { animation: arrivee 0.45s var(--elan) both; }
 /* Photo de la page À propos */
 .profil-img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: var(--rayon); }
 @media (max-width: 900px) { .profil-img { max-width: 260px; } }
+
+/* Lien dans un scénario de la page Le futur */
+.scenario p a { color: var(--cyan-fonce); }
