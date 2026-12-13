@@ -106,10 +106,12 @@
 
             <div class="duo">
               <article class="carte carte-accent">
+                <img class="icone" src="images/icone-ia-faible.svg" alt="" width="56" height="56">
                 <h3>IA faible</h3>
                 <p>C'est celle qu'on utilise aujourd'hui. Elle est faite pour une tâche précise : reconnaître un visage, traduire une phrase, te recommander une vidéo ou jouer aux échecs. Elle peut être super performante dans son domaine, mais en dehors de ça, ses capacités sont limitées.</p>
               </article>
               <article class="carte carte-accent-2">
+                <img class="icone" src="images/icone-ia-forte.svg" alt="" width="56" height="56">
                 <h3>IA forte</h3>
                 <p>Elle serait capable de s'adapter à toutes sortes de problèmes et de réfléchir de façon générale, comme un humain. Les chercheurs débattent même de la possibilité qu'elle ait une forme de conscience. Pour l'instant, ça reste une idée théorique.</p>
               </article>
@@ -138,11 +140,51 @@
               </div>
             </div>
 
-            <!-- ✏️ À REMPLACER : pour mettre une image, remplacer le <div> par
-                 <img src="images/nom-du-fichier.jpg" alt="description de l'image"> -->
-            <figure>
-              <div class="image-a-venir">Image ou schéma à venir</div>
-              <figcaption>Légende et source de l'image à venir.</figcaption>
+            <!-- Schéma des trois étapes, dessiné directement en code (SVG) -->
+            <figure class="schema">
+              <svg viewBox="0 0 760 210" role="img" aria-label="Les trois étapes de l'apprentissage d'une IA : les données, l'entraînement, la prédiction">
+                <defs>
+                  <marker id="fleche" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0B7285"/></marker>
+                </defs>
+                <!-- Étape 1 : des exemples (une grille de petites images) -->
+                <g>
+                  <rect x="20" y="20" width="200" height="130" rx="6" fill="#FFFFFF" stroke="#D8DFE9"/>
+                  <rect x="56" y="44" width="34" height="26" rx="3" fill="#0B7285" opacity=".85"/>
+                  <rect x="100" y="44" width="34" height="26" rx="3" fill="#6D3FE0" opacity=".7"/>
+                  <rect x="144" y="44" width="34" height="26" rx="3" fill="#0B7285" opacity=".5"/>
+                  <rect x="56" y="80" width="34" height="26" rx="3" fill="#6D3FE0" opacity=".5"/>
+                  <rect x="100" y="80" width="34" height="26" rx="3" fill="#0B7285" opacity=".7"/>
+                  <rect x="144" y="80" width="34" height="26" rx="3" fill="#6D3FE0" opacity=".85"/>
+                  <text x="120" y="132" text-anchor="middle" font-size="12" fill="#4B5B76">des milliers d'exemples</text>
+                  <text x="120" y="182" text-anchor="middle" font-size="16" font-weight="700" fill="#0B1D3A" font-family="Space Grotesk, sans-serif">1. Les données</text>
+                </g>
+                <path d="M230 85 H268" stroke="#0B7285" stroke-width="2" marker-end="url(#fleche)"/>
+                <!-- Étape 2 : un petit réseau de neurones -->
+                <g>
+                  <rect x="280" y="20" width="200" height="130" rx="6" fill="#FFFFFF" stroke="#D8DFE9"/>
+                  <g stroke="#A9B6CC" stroke-width="1">
+                    <path d="M330 52 L380 42 M330 52 L380 72 M330 52 L380 102 M330 85 L380 42 M330 85 L380 72 M330 85 L380 102 M330 118 L380 42 M330 118 L380 72 M330 118 L380 102 M380 42 L430 70 M380 72 L430 70 M380 102 L430 70 M380 42 L430 100 M380 72 L430 100 M380 102 L430 100"/>
+                  </g>
+                  <g fill="#0B7285"><circle cx="330" cy="52" r="7"/><circle cx="330" cy="85" r="7"/><circle cx="330" cy="118" r="7"/></g>
+                  <g fill="#6D3FE0"><circle cx="380" cy="42" r="7"/><circle cx="380" cy="72" r="7"/><circle cx="380" cy="102" r="7"/></g>
+                  <g fill="#0B1D3A"><circle cx="430" cy="70" r="7"/><circle cx="430" cy="100" r="7"/></g>
+                  <text x="380" y="140" text-anchor="middle" font-size="12" fill="#4B5B76">elle ajuste ses calculs</text>
+                  <text x="380" y="182" text-anchor="middle" font-size="16" font-weight="700" fill="#0B1D3A" font-family="Space Grotesk, sans-serif">2. L'entraînement</text>
+                </g>
+                <path d="M490 85 H528" stroke="#0B7285" stroke-width="2" marker-end="url(#fleche)"/>
+                <!-- Étape 3 : une nouvelle donnée reconnue -->
+                <g>
+                  <rect x="540" y="20" width="200" height="130" rx="6" fill="#FFFFFF" stroke="#D8DFE9"/>
+                  <rect x="585" y="46" width="44" height="34" rx="3" fill="#0B7285" opacity=".85"/>
+                  <path d="M645 63 H668" stroke="#4B5B76" stroke-width="1.5" marker-end="url(#fleche)"/>
+                  <circle cx="690" cy="63" r="14" fill="#E8F7F1" stroke="#0B7A55" stroke-width="1.5"/>
+                  <path d="M683 63 l5 5 l9 -10" fill="none" stroke="#0B7A55" stroke-width="2"/>
+                  <text x="640" y="114" text-anchor="middle" font-size="12" fill="#4B5B76">elle reconnaît une donnée</text>
+                  <text x="640" y="130" text-anchor="middle" font-size="12" fill="#4B5B76">qu'elle n'a jamais vue</text>
+                  <text x="640" y="182" text-anchor="middle" font-size="16" font-weight="700" fill="#0B1D3A" font-family="Space Grotesk, sans-serif">3. La prédiction</text>
+                </g>
+              </svg>
+              <figcaption>Schéma : les trois étapes de l'apprentissage d'une IA.</figcaption>
             </figure>
           </section>
 
@@ -190,8 +232,7 @@
       <div class="pied-grille">
         <div>
           <a href="index.html" class="logo"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="16" cy="16" r="14.5" stroke="#22D3EE" stroke-width="1.5"/><path d="M9.5 12.5 16 8l6.5 5-3 8.5-8.5-1.5z M16 8l3.5 13.5 M9.5 12.5l10 9" stroke="#22D3EE" stroke-width="1.2" stroke-linejoin="round"/><circle cx="9.5" cy="12.5" r="2" fill="#F5F7FA"/><circle cx="16" cy="8" r="2" fill="#F5F7FA"/><circle cx="22.5" cy="13" r="2" fill="#8B5CF6"/><circle cx="19.5" cy="21.5" r="2" fill="#F5F7FA"/><circle cx="11" cy="20" r="2" fill="#F5F7FA"/></svg><span>Le futur de l'IA</span></a>
-          <!-- ✏️ À REMPLACER : une phrase qui présente le site -->
-          <p>Texte à venir. Cette phrase marque l'emplacement du contenu final.</p>
+          <p>Un site pour comprendre l'intelligence artificielle : son histoire, ses impacts et son futur.</p>
         </div>
         <div>
           <h2>Comprendre</h2>

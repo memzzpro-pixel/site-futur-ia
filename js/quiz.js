@@ -9,18 +9,69 @@
    question    : le texte de la question
    choix       : les réponses possibles (on peut en mettre 2, 3 ou 4)
    bonne       : le numéro de la bonne réponse (0 = la première, 1 = la deuxième...)
-   explication : la phrase affichée après avoir répondu                    */
+   explication : la phrase affichée après avoir répondu
+   Astuce : on écrit les apostrophes avec le signe ’ (et non ').           */
 const questions = [
-  { question: 'Question 1 à écrire', choix: ['Choix A', 'Choix B', 'Choix C', 'Choix D'], bonne: 0, explication: 'Explication à venir : pourquoi c\'est la bonne réponse.' },
-  { question: 'Question 2 à écrire', choix: ['Choix A', 'Choix B', 'Choix C', 'Choix D'], bonne: 0, explication: 'Explication à venir : pourquoi c\'est la bonne réponse.' },
-  { question: 'Question 3 à écrire', choix: ['Choix A', 'Choix B', 'Choix C', 'Choix D'], bonne: 0, explication: 'Explication à venir : pourquoi c\'est la bonne réponse.' },
-  { question: 'Question 4 à écrire', choix: ['Choix A', 'Choix B', 'Choix C', 'Choix D'], bonne: 0, explication: 'Explication à venir : pourquoi c\'est la bonne réponse.' },
-  { question: 'Question 5 à écrire', choix: ['Choix A', 'Choix B', 'Choix C', 'Choix D'], bonne: 0, explication: 'Explication à venir : pourquoi c\'est la bonne réponse.' },
-  { question: 'Question 6 à écrire', choix: ['Choix A', 'Choix B', 'Choix C', 'Choix D'], bonne: 0, explication: 'Explication à venir : pourquoi c\'est la bonne réponse.' },
-  { question: 'Question 7 à écrire', choix: ['Choix A', 'Choix B', 'Choix C', 'Choix D'], bonne: 0, explication: 'Explication à venir : pourquoi c\'est la bonne réponse.' },
-  { question: 'Question 8 à écrire', choix: ['Choix A', 'Choix B', 'Choix C', 'Choix D'], bonne: 0, explication: 'Explication à venir : pourquoi c\'est la bonne réponse.' },
-  { question: 'Question 9 à écrire', choix: ['Choix A', 'Choix B', 'Choix C', 'Choix D'], bonne: 0, explication: 'Explication à venir : pourquoi c\'est la bonne réponse.' },
-  { question: 'Question 10 à écrire', choix: ['Choix A', 'Choix B', 'Choix C', 'Choix D'], bonne: 0, explication: 'Explication à venir : pourquoi c\'est la bonne réponse.' }
+  {
+    question: 'C’est quoi, l’intelligence artificielle?',
+    choix: ['Un robot qui ressent des émotions', 'Une technologie qui permet aux machines d’imiter certaines capacités humaines', 'Un ordinateur qui ne fait jamais d’erreurs', 'Un logiciel qui sert seulement à jouer aux échecs'],
+    bonne: 1,
+    explication: 'L’IA permet aux machines d’imiter certaines capacités humaines : apprendre, raisonner, créer du contenu ou prendre des décisions.'
+  },
+  {
+    question: 'Qui a proposé l’expression « intelligence artificielle », en 1956?',
+    choix: ['Alan Turing', 'Garry Kasparov', 'John McCarthy', 'Yoshua Bengio'],
+    bonne: 2,
+    explication: 'C’est John McCarthy, à la conférence de Dartmouth, aux États-Unis. Alan Turing, lui, avait posé la question « une machine peut-elle penser? » en 1950.'
+  },
+  {
+    question: 'Quel type d’IA utilise-t-on aujourd’hui?',
+    choix: ['L’IA faible', 'L’IA forte', 'L’IA consciente', 'Les trois en même temps'],
+    bonne: 0,
+    explication: 'On utilise l’IA faible, faite pour des tâches précises. L’IA forte, capable de penser de façon générale comme un humain, reste une idée théorique.'
+  },
+  {
+    question: 'Comment s’appelle la méthode où une machine apprend à partir d’exemples, sans qu’on écrive chaque règle à la main?',
+    choix: ['Le test de Turing', 'Un système expert', 'Un algorithme de recette', 'L’apprentissage automatique'],
+    bonne: 3,
+    explication: 'C’est l’apprentissage automatique (machine learning). On montre à la machine plein d’exemples et elle trouve elle-même les régularités.'
+  },
+  {
+    question: 'Qu’est-ce que le premier « hiver de l’IA »?',
+    choix: ['Une période où la recherche sur l’IA a beaucoup ralenti', 'Une IA qui prédit la météo', 'Le nom du premier robot autonome', 'Le lancement de ChatGPT'],
+    bonne: 0,
+    explication: 'Après le rapport Lighthill, en 1973, le financement a baissé et la recherche a beaucoup ralenti jusqu’en 1980.'
+  },
+  {
+    question: 'Combien de personnes utilisaient ChatGPT deux mois après son lancement?',
+    choix: ['Environ 1 million', 'Environ 10 millions', 'Plus de 100 millions', 'Plus de 5 milliards'],
+    bonne: 2,
+    explication: 'Plus de 100 millions de personnes l’utilisaient en seulement deux mois, ce qui a rendu l’IA générative accessible à tout le monde.'
+  },
+  {
+    question: 'Qu’est-ce qu’un biais, en IA?',
+    choix: ['Un virus qui attaque l’ordinateur', 'Une erreur qui pousse l’IA à traiter certaines personnes de façon injuste', 'Une IA qui crée des images', 'Une panne d’électricité'],
+    bonne: 1,
+    explication: 'Un biais vient souvent des données d’entraînement : si elles contiennent des préjugés, l’IA les reproduit.'
+  },
+  {
+    question: 'Un radiologiste signe un rapport produit par l’IA sans le vérifier, et le rapport contient une erreur. Qui est responsable?',
+    choix: ['L’IA', 'La compagnie qui a créé l’IA', 'Personne', 'Le radiologiste'],
+    bonne: 3,
+    explication: 'Selon le Collège des médecins du Québec, c’est le médecin qui reste responsable de ses décisions, peu importe l’outil.'
+  },
+  {
+    question: 'Selon l’OCDE, environ quelle part des emplois risque de disparaître à cause de l’automatisation?',
+    choix: ['4 %', '14 %', '34 %', '55 %'],
+    bonne: 1,
+    explication: 'Environ 14 % des emplois risquent de disparaître, et 34 % seront profondément transformés.'
+  },
+  {
+    question: 'Quelles sont les trois catégories de risques du rapport international sur la sécurité de l’IA?',
+    choix: ['Les virus, les robots et les pannes', 'L’école, la santé et le travail', 'L’utilisation malveillante, les dysfonctionnements et les risques pour toute la société', 'Le passé, le présent et le futur'],
+    bonne: 2,
+    explication: 'Le rapport, dirigé par Yoshua Bengio, classe les risques en trois catégories : l’utilisation malveillante, les dysfonctionnements et les risques pour toute la société.'
+  }
 ];
 
 // ---------- 2. On trouve les éléments de la page ----------

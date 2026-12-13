@@ -945,3 +945,45 @@ main { animation: arrivee 0.45s var(--elan) both; }
 
 /* Appel de note dans la signature d'une citation */
 .citation cite .note { font-size: 0.8em; }
+
+
+/* ---------- 22. FINITIONS ---------- */
+/* Schéma dessiné en SVG (page C'est quoi l'IA?) */
+.schema { margin-top: 32px; padding: 20px; background: var(--blanc); border: 1px solid var(--trait-jour); border-radius: var(--rayon); }
+.schema svg { width: 100%; height: auto; display: block; font-family: var(--police-texte); }
+
+/* Grand logo de la page À propos */
+.profil-visuel {
+  display: flex; align-items: center; justify-content: center;
+  aspect-ratio: 4 / 5;
+  background: var(--nuit);
+  border-radius: var(--rayon);
+  background-image: radial-gradient(rgba(34, 211, 238, 0.25) 1px, transparent 1.5px);
+  background-size: 20px 20px;
+}
+.profil-visuel svg { width: 55%; height: auto; }
+.bloc .liste a { color: var(--cyan-fonce); }
+
+/* Ligne du temps : sans image, le texte prend toute la largeur */
+.frise-fiche.sans-image { grid-template-columns: 1fr; }
+.frise-fiche.sans-image #frise-image { display: none; }
+
+@media (max-width: 900px) {
+  .profil-visuel { max-width: 260px; }
+}
+
+
+/* ---------- 23. IMAGES ET ICÔNES ----------
+   Les illustrations sont dans le dossier images/ (des fichiers .svg dessinés en code). */
+.icone { display: block; width: 56px; height: 56px; margin-bottom: 18px; }
+.risque .icone { margin-bottom: 20px; }
+.scenario-cote .icone { width: 48px; height: 48px; margin-bottom: 10px; }
+.carte .icone { width: 48px; height: 48px; margin-bottom: 14px; }
+
+/* Image de la ligne du temps */
+.frise-fiche #frise-image img { display: block; width: 100%; height: auto; border-radius: var(--rayon); }
+.frise-fiche.apparait #frise-image img { animation: glisse 0.4s var(--elan) both; }
+
+/* Photo de la page À propos */
+.profil-img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: var(--rayon); }
+@media (max-width: 900px) { .profil-img { max-width: 260px; } }
