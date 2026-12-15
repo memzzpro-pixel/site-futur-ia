@@ -990,3 +990,43 @@ main { animation: arrivee 0.45s var(--elan) both; }
 
 /* Lien dans un scénario de la page Le futur */
 .scenario p a { color: var(--cyan-fonce); }
+
+/* ---------- 24. VIDÉO (page Le futur) ---------- */
+.video-bloc {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 32px;
+  align-items: center;
+  margin-top: 40px;
+  padding: 24px;
+  background: var(--papier);
+  border: 1px solid var(--trait-jour);
+  border-radius: var(--rayon);
+}
+.video-bloc video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 9 / 16;
+  object-fit: contain;
+  background: var(--nuit);
+  border-radius: var(--rayon);
+}
+/* Plein écran : on montre toute la vidéo, sans rien couper */
+.video-bloc video:fullscreen,
+.video-bloc video:-webkit-full-screen {
+  width: 100%;
+  height: 100%;
+  aspect-ratio: auto;
+  object-fit: contain;
+  border-radius: 0;
+  background: #000;
+}
+.video-bloc h3 { font-size: 1.3rem; margin: 8px 0 10px; color: var(--nuit); }
+.video-bloc figcaption { margin-top: 0; font-size: 1rem; }
+.video-bloc p { color: #25354F; }
+.video-duree { margin-top: 14px; font-size: 0.88rem; color: var(--gris-jour) !important; }
+
+@media (max-width: 900px) {
+  .video-bloc { grid-template-columns: 1fr; gap: 20px; padding: 16px; }
+  .video-bloc video { max-width: 320px; margin: 0 auto; }
+}
